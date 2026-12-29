@@ -21,7 +21,7 @@
     "ci:report": "node scripts/ci-local.mjs"
   },
   "dependencies": {
-    "three": "0.186.1"
+    "three": "0.188.0"
   },
   "devDependencies": {
     "@eslint/js": "9.39.5",
